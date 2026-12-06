@@ -1,6 +1,6 @@
 # +UltraFit
 
-> +UltraFit (pronounced "Plus UltraFit") is a workout tracker and gym log for iPhone and Apple Watch, made by independent developer Brian Ngo. It logs strength workouts, plans the next session with a built-in strength coach, and tracks calories and macros. Logging is free, with no account and no ads, and the log is stored on the user's iPhone; an optional +UltraFit Pro (monthly, yearly or lifetime) adds Ask the coach, an adaptive week plan, 12 programs, smart nutrition and deeper stats.
+> +UltraFit (pronounced "Plus UltraFit") is a workout tracker and gym log for iPhone and Apple Watch, made by an independent developer. It logs strength workouts, plans the next session with a built-in strength coach, and tracks calories and macros. Logging is free, with no account and no ads, and the log is stored on the user's iPhone; an optional +UltraFit Pro (monthly, yearly or lifetime) adds Ask the coach, an adaptive week plan, 12 programs, smart nutrition and deeper stats.
 
 Key facts:
 
