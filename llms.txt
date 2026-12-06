@@ -1,18 +1,19 @@
-# +Ultra
+# +UltraFit
 
-> +Ultra (pronounced "Plus Ultra") is a free workout tracker and gym log for iPhone and Apple Watch, made by independent developer Brian Ngo. It logs strength workouts, plans the next session with a built-in strength coach, and tracks calories and macros. It has no subscription, no account and no ads, and stores the user's log on their iPhone.
+> +UltraFit (pronounced "Plus UltraFit") is a workout tracker and gym log for iPhone and Apple Watch, made by independent developer Brian Ngo. It logs strength workouts, plans the next session with a built-in strength coach, and tracks calories and macros. Logging is free, with no account and no ads, and the log is stored on the user's iPhone; an optional +UltraFit Pro (monthly, yearly or lifetime) adds Ask the coach, an adaptive week plan, 12 programs, smart nutrition and deeper stats.
 
 Key facts:
 
-- Price: free. No subscription and no ads. The only purchases are optional one-time tips, which unlock nothing.
-- Platforms: iPhone (iOS 17 or later) and Apple Watch (watchOS 10 or later). Not available for iPad or Android.
+- Price: free to log, no ads. +UltraFit Pro is $1.99/month or $19.99/year with a 1-month free trial, or $69.99 once (US prices). It adds Ask the coach, an adaptive week plan, programs, adaptive calorie targets, AI food logging, All Charts, muscle map, strength levels, sleep score, readiness and metabolic age. A lapsed Pro user keeps all their data and export.
+- Platforms: iPhone (iOS 26 or later) and Apple Watch (watchOS 10 or later). Not available for iPad or Android.
 - Account: none required.
-- Data: stored on the iPhone, with an optional backup to the user's own iCloud. Food searches go to Open Food Facts without identifying the user.
-- Workout logging: 260+ built-in exercises plus custom ones; reps, weight and effort; warm-up, failure and drop sets; voice set logging on iOS 26 or later ("100 for 6"); rest timer on iPhone, Lock Screen and Apple Watch; plate calculator.
-- Coach: suggests the next weight, detects plateaus, flags undertrained muscles, and uses sleep, HRV and resting heart rate from Apple Health to hold increases when recovery looks low. Uses Apple's on-device model where Apple Intelligence is available.
-- Programs: 12, including StrongLifts 5x5, Push/Pull/Legs, Upper/Lower and a full-body starter, chosen from the user's goal and training days.
-- Progress: personal records, estimated one-rep max, volume per muscle, strength levels, consistency calendar, Sleep page, progress photos, Training Report PDF.
-- Nutrition: calorie counter and macro tracker with food search, barcode and nutrition-label scanning, meal photos and meal descriptions; targets adapt to weigh-ins. Free.
+- Data: stored on the iPhone, with an optional backup to the user's own iCloud. Food searches go to Open Food Facts with no account or device ID. Restaurant search runs on your iPhone; nothing is sent. Restaurant data from OpenNutrition (https://www.opennutrition.app), available under the Open Database License (ODbL). The friends leaderboard publishes weekly totals only after the user joins.
+- Health: for general fitness and wellness, not a medical device; it does not diagnose, treat or prevent any condition.
+- Workout logging: 260+ built-in exercises plus custom ones; reps, weight and effort; warm-up, failure and drop sets; log a set by voice during a workout with the in-app mic or Siri ("100 for 6"); rest timer on iPhone, Lock Screen and Apple Watch; plate calculator.
+- Coach: free, it plans the next session, suggests the next weight and holds an increase when Apple Health recovery data looks low. +UltraFit Pro adds Ask the coach, a week plan that adjusts to missed days, plateau and deload calls, and sleep, HRV and resting heart rate comparisons. Where Apple Intelligence is available, Apple's on-device model writes the post-workout debrief (free) and explains the plan inside Ask the coach (Pro).
+- Programs (+UltraFit Pro): 12, including Barbell 5x5, Push/Pull/Legs and Upper/Lower, chosen from the user's goal and training days. The user's own routines are free and unlimited.
+- Progress: free personal records, estimated one-rep max, weekly sets per muscle against a usual range, top-lift trends and Year in Review. +UltraFit Pro adds All Charts, the muscle map, training load, strength levels, week and month recaps, sleep score and a Training Report PDF.
+- Nutrition: calorie counter and macro tracker with food search, barcode and nutrition-label scanning, meal photos and meal descriptions (Pro); targets adapt to weigh-ins (Pro). Logging, search, barcode, custom foods and rings are free.
 - Apple Health: two-way sync of workouts, food, water and weigh-ins; reads workouts from other apps, steps, sleep, HRV and resting heart rate.
 - Switching: imports CSV exports from Strong and Hevy, and Apple Health workouts; exports a full CSV.
 - Social: friends leaderboard by friend code, optional shared PRs.
@@ -23,6 +24,8 @@ Key facts:
 - [Home](https://yeye69oc.github.io/plusultra-site/): overview and key facts
 - [Support and FAQ](https://yeye69oc.github.io/plusultra-site/support/): how features work, contact
 - [Privacy policy](https://yeye69oc.github.io/plusultra-site/privacy/): exactly what data leaves the device
+- [Consumer Health Data Privacy Policy](https://yeye69oc.github.io/plusultra-site/consumer-health-data/): consumer health data under Washington, Nevada and Connecticut law
+- [Terms of Use](https://yeye69oc.github.io/plusultra-site/terms/): additional terms on top of Apple's standard EULA
 
 ## Contact
 

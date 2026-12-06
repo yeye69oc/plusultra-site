@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>+UltraFit food data and credits</title>
+<meta name="description" content="Where +UltraFit's food data comes from: OpenNutrition (restaurant foods, ODbL), Open Food Facts (ODbL) and USDA FoodData Central (CC0). Download the restaurant database +UltraFit bundles.">
+<link rel="canonical" href="https://yeye69oc.github.io/plusultra-site/data/">
+<link rel="icon" type="image/png" href="../icon-512.png">
+<meta property="og:title" content="+UltraFit food data and credits">
+<meta property="og:url" content="https://yeye69oc.github.io/plusultra-site/data/">
+<meta property="og:image" content="https://yeye69oc.github.io/plusultra-site/icon-512.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    --accent: #0a84ff;
+    --bg: #f5f5f7;
+    --card: #ffffff;
+    --text: #1d1d1f;
+    --muted: #6e6e73;
+    --border: #e5e5ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --card: #1c1c1e;
+      --text: #f5f5f7;
+      --muted: #98989d;
+      --border: #2c2c2e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+  .app { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+  .icon {
+    width: 72px; height: 72px; border-radius: 18px;
+    background: linear-gradient(135deg, #0a84ff, #00c7be);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 36px; flex-shrink: 0;
+  }
+  h1 { font-size: 28px; margin: 0; letter-spacing: -0.02em; }
+  .tagline { color: var(--muted); margin: 4px 0 0; }
+  h2 { font-size: 20px; margin: 40px 0 12px; letter-spacing: -0.01em; }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 20px; margin-bottom: 12px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 16px; }
+  .card p { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul { margin: 0 0 10px; padding-left: 20px; color: var(--muted); font-size: 15px; }
+  .card ul:last-child { margin-bottom: 0; }
+  .card li { margin-bottom: 4px; }
+  .lede { font-size: 17px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .email { display: inline-block; margin-top: 8px; font-size: 17px; font-weight: 600; }
+  .updated { color: var(--muted); font-size: 14px; margin-top: 4px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 13px; }
+  footer a { color: var(--muted); text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="app">
+      <img class="icon" src="../icon-512.png" width="72" height="72" alt="+UltraFit app icon">
+      <div>
+        <h1>+UltraFit</h1>
+        <p class="tagline">Food data and credits</p>
+      </div>
+    </div>
+    <p class="updated">Last updated 27 November 2026</p>
+
+    <h2>Restaurant foods: OpenNutrition</h2>
+    <div class="card">
+      <p class="lede">+UltraFit's restaurant foods contain information from
+      <a href="https://www.opennutrition.app">OpenNutrition</a>, which is made available here under the
+      <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL)</a>. Its contents are
+      under OpenNutrition's modified <a href="LICENSE-DbCL.txt">Database Contents License</a>.</p>
+      <p>About 3,400 menu items from 42 US chains, kept on your iPhone: no restaurant search leaves it. The
+      numbers are the chains' published nutrition as OpenNutrition compiled it, with AI help, in March 2025
+      (release 2025.1). Menus change, so check a chain's own figures when it matters.</p>
+      <p>The database +UltraFit bundles is a derivative of OpenNutrition's and is offered under the same licence:</p>
+      <ul>
+        <li><a href="RestaurantFoods.sqlite">RestaurantFoods.sqlite</a> (SQLite, about 1 MB): the restaurant
+        items only, per 100 g, with the label's nutrients (calories, protein, carbs, fat, fibre, sugars, sodium,
+        saturated and trans fat, cholesterol). Under the <a href="LICENSE-ODbL.txt">ODbL 1.0</a>.</li>
+        <li><a href="restaurant-foods.py">restaurant-foods.py</a>: the script that builds it from OpenNutrition's
+        <a href="https://www.opennutrition.app/download">download</a>, so every change made to the data can be
+        seen and repeated.</li>
+      </ul>
+      <p>Corrections to the data are welcome at
+      <a href="mailto:opensource@opennutrition.app">opensource@opennutrition.app</a>.</p>
+    </div>
+
+    <h2>Packaged foods and barcodes: Open Food Facts</h2>
+    <div class="card">
+      <p>Product data from <a href="https://world.openfoodfacts.org">Open Food Facts</a>, &copy; Open Food Facts
+      contributors, available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database
+      License</a>.</p>
+    </div>
+
+    <h2>Generic foods: USDA FoodData Central</h2>
+    <div class="card">
+      <p>Generic foods from <a href="https://fdc.nal.usda.gov">USDA FoodData Central</a>, in the public domain
+      (CC0 1.0), kept on your iPhone.</p>
+    </div>
+
+    <footer>
+      +UltraFit · <a href="../">Home</a> · <a href="../support/">Support</a> · <a href="../privacy/">Privacy Policy</a> ·
+      <a href="../consumer-health-data/">Consumer Health Data Privacy Policy</a> ·
+      <a href="../terms/">Terms of Use</a> · © 2026 Brian Ngo
+    </footer>
+  </div>
+</body>
+</html>
